@@ -1,0 +1,1176 @@
+{
+  "before": [
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 75.70782361680322,
+      "wall_s": 3.5295460569977877,
+      "finish": "length",
+      "sha": null,
+      "spec": {
+        "accepted": 0,
+        "drafted": 0,
+        "rounds": 0
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 75.745694080073,
+      "wall_s": 3.5136180330009665,
+      "finish": "length",
+      "sha": null,
+      "spec": {
+        "accepted": 0,
+        "drafted": 0,
+        "rounds": 0
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 75.90089902382516,
+      "wall_s": 3.5093267490010476,
+      "finish": "length",
+      "sha": null,
+      "spec": {
+        "accepted": 0,
+        "drafted": 0,
+        "rounds": 0
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 75.879487899751,
+      "wall_s": 3.528382957003487,
+      "finish": "length",
+      "sha": null,
+      "spec": {
+        "accepted": 0,
+        "drafted": 0,
+        "rounds": 0
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 75.24188051589374,
+      "wall_s": 3.540480386996933,
+      "finish": "length",
+      "sha": null,
+      "spec": {
+        "accepted": 0,
+        "drafted": 0,
+        "rounds": 0
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 75.14815237216193,
+      "wall_s": 3.5491448499960825,
+      "finish": "length",
+      "sha": null,
+      "spec": {
+        "accepted": 0,
+        "drafted": 0,
+        "rounds": 0
+      }
+    }
+  ],
+  "nv-verified": [
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 47.28948898944632,
+      "wall_s": 5.480488640998374,
+      "finish": "length",
+      "sha": "bb0296689508ed7d23137b3a862ff8c5510886876f2e1e70411671171384f623",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 47.337784853129385,
+      "wall_s": 5.474066082999343,
+      "finish": "length",
+      "sha": "decbf658ca340a32a5e9b70f4fffe4ca5cb86202a4a244bbef52dbbc87992e7c",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 47.34442053885403,
+      "wall_s": 5.471425821000594,
+      "finish": "length",
+      "sha": "c8bb970529b8b8c36198f80e93aa7b7c4d5dd81b8c256329cb0b5881fdc0a488",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 47.3282402850973,
+      "wall_s": 5.4993926669994835,
+      "finish": "length",
+      "sha": "41a8555564bf01ad9fea899c41f2d2d577cf79d6e00ca6b8237cef6b2fa01505",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 47.34010053659479,
+      "wall_s": 5.4715141390042845,
+      "finish": "length",
+      "sha": "b72f304ce670683f3776d0ac4bdcf4aec920763a6117bb9a8e4ac11ebf89f30b",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 47.32715994518267,
+      "wall_s": 5.47525246800069,
+      "finish": "length",
+      "sha": "e9b57cfda001aec98e8af095d97e16201bbe2bcf34a36367aeadec5e913ddbf9",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    }
+  ],
+  "exl3-verified": [
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 42.38951705075651,
+      "wall_s": 6.121025496999209,
+      "finish": "length",
+      "sha": "b9b4deda5817051e30fd8821aa5a564db64c7f1a6a2f28cb114b38ec285858a4",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 42.622578650440246,
+      "wall_s": 6.084030882004299,
+      "finish": "length",
+      "sha": "d9911a9fe34595ae55c4c485c799ad7f53441e76b742da81ba3f71769d0d2e93",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 42.64236667243404,
+      "wall_s": 6.0815767699969,
+      "finish": "length",
+      "sha": "b57bc782b77231bb76c99023ac1374bd1fbb3901c9da72b8f99c94224d28240e",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 42.61796366090683,
+      "wall_s": 6.098397654997825,
+      "finish": "length",
+      "sha": "27663e2e12ba12b3618cd912dc4a0cc3e434e3eb76980dec08fee839d4525117",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 42.6456706383334,
+      "wall_s": 6.082148822999443,
+      "finish": "length",
+      "sha": "54390d25a053dfaa1d8ce19c15d51ea119f7651c574eb73d471933afcdbf8b5b",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 42.643136613324906,
+      "wall_s": 6.0820270359981805,
+      "finish": "length",
+      "sha": "9ce435ddb2c012e16e83accf8dfdb59058584b5841444249baf87174cd023d30",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    }
+  ],
+  "winner": [
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 70.01654046314756,
+      "wall_s": 3.6712987139981124,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.71795712268154,
+      "wall_s": 3.6899177849991247,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.6908942593054,
+      "wall_s": 3.692054379003821,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.5225224213495,
+      "wall_s": 3.6990583520018845,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.5047211077724,
+      "wall_s": 3.7016831069995533,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.46013360079226,
+      "wall_s": 3.7040483460004907,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 120.52468102976557,
+      "wall_s": 2.1544383150030626,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 92,
+        "drafted": 927,
+        "accepted": 163,
+        "acceptance_rate": 0.17583603020496225,
+        "tokens_per_round": 2.782608695652174
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 103.85663530685697,
+      "wall_s": 2.4937835859964252,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 109,
+        "drafted": 865,
+        "accepted": 146,
+        "acceptance_rate": 0.16878612716763006,
+        "tokens_per_round": 2.3486238532110093
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 180.5256013928472,
+      "wall_s": 1.4514614979998441,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 61,
+        "drafted": 611,
+        "accepted": 194,
+        "acceptance_rate": 0.31751227495908346,
+        "tokens_per_round": 4.19672131147541
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 116.83110510315984,
+      "wall_s": 2.2223251030009123,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 100,
+        "drafted": 612,
+        "accepted": 155,
+        "acceptance_rate": 0.25326797385620914,
+        "tokens_per_round": 2.56
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 181.9376340907119,
+      "wall_s": 1.44134149599995,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 61,
+        "drafted": 555,
+        "accepted": 194,
+        "acceptance_rate": 0.34954954954954953,
+        "tokens_per_round": 4.19672131147541
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 177.0275841507529,
+      "wall_s": 1.4781322769995313,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 62,
+        "drafted": 616,
+        "accepted": 193,
+        "acceptance_rate": 0.3133116883116883,
+        "tokens_per_round": 4.129032258064516
+      }
+    }
+  ],
+  "early": [
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.57823070566542,
+      "wall_s": 3.692976947000716,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.34514915935588,
+      "wall_s": 3.707891568003106,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.19585903693341,
+      "wall_s": 3.714852709999832,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.15435128192739,
+      "wall_s": 3.718196132002049,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.259850476734,
+      "wall_s": 3.7116451500041876,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.1449168745612,
+      "wall_s": 3.7179393819969846,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 120.29573168680322,
+      "wall_s": 2.1503505739965476,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 92,
+        "drafted": 842,
+        "accepted": 163,
+        "acceptance_rate": 0.19358669833729217,
+        "tokens_per_round": 2.782608695652174
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 103.28378999483414,
+      "wall_s": 2.499998617997335,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 112,
+        "drafted": 609,
+        "accepted": 143,
+        "acceptance_rate": 0.2348111658456486,
+        "tokens_per_round": 2.2857142857142856
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 176.10757178669323,
+      "wall_s": 1.478506619001564,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 63,
+        "drafted": 509,
+        "accepted": 192,
+        "acceptance_rate": 0.37721021611001965,
+        "tokens_per_round": 4.063492063492063
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 115.49321365341369,
+      "wall_s": 2.239606889001152,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 100,
+        "drafted": 628,
+        "accepted": 155,
+        "acceptance_rate": 0.24681528662420382,
+        "tokens_per_round": 2.56
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 178.32568079793768,
+      "wall_s": 1.460651648005296,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 61,
+        "drafted": 673,
+        "accepted": 194,
+        "acceptance_rate": 0.28826151560178304,
+        "tokens_per_round": 4.19672131147541
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 175.3809462945949,
+      "wall_s": 1.4849516449976363,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 62,
+        "drafted": 616,
+        "accepted": 193,
+        "acceptance_rate": 0.3133116883116883,
+        "tokens_per_round": 4.129032258064516
+      }
+    }
+  ],
+  "pact": [
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.03253060547092,
+      "wall_s": 3.722219581999525,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 68.64392659954353,
+      "wall_s": 3.745043050003005,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 68.84602130925562,
+      "wall_s": 3.73393821100035,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 68.56622203741979,
+      "wall_s": 3.7495095639969804,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 68.70623901601441,
+      "wall_s": 3.741380093000771,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 68.78924984436068,
+      "wall_s": 3.7374515249975957,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 115.52587692455052,
+      "wall_s": 2.2390357100011897,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 92,
+        "drafted": 1119,
+        "accepted": 163,
+        "acceptance_rate": 0.1456657730116175,
+        "tokens_per_round": 2.782608695652174
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 101.00457602578413,
+      "wall_s": 2.55573412800004,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 112,
+        "drafted": 653,
+        "accepted": 143,
+        "acceptance_rate": 0.21898928024502298,
+        "tokens_per_round": 2.2857142857142856
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 172.14647581511932,
+      "wall_s": 1.51255794899771,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 62,
+        "drafted": 681,
+        "accepted": 193,
+        "acceptance_rate": 0.2834067547723935,
+        "tokens_per_round": 4.129032258064516
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 113.91619908400227,
+      "wall_s": 2.270342529998743,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 100,
+        "drafted": 628,
+        "accepted": 155,
+        "acceptance_rate": 0.24681528662420382,
+        "tokens_per_round": 2.56
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 178.57066464412443,
+      "wall_s": 1.4590194539996446,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 61,
+        "drafted": 555,
+        "accepted": 194,
+        "acceptance_rate": 0.34954954954954953,
+        "tokens_per_round": 4.19672131147541
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 173.65796494752794,
+      "wall_s": 1.4995393690041965,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 62,
+        "drafted": 616,
+        "accepted": 193,
+        "acceptance_rate": 0.3133116883116883,
+        "tokens_per_round": 4.129032258064516
+      }
+    }
+  ],
+  "recipe": [
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.49616236427332,
+      "wall_s": 3.6999379210028565,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.29042097167554,
+      "wall_s": 3.7127588799994555,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.29127754729967,
+      "wall_s": 3.7122516260060365,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.14900522546152,
+      "wall_s": 3.7212402279983507,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.31464932804766,
+      "wall_s": 3.7102915169962216,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.26746478917727,
+      "wall_s": 3.7146354430005886,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 119.62333123676166,
+      "wall_s": 2.166153424004733,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 92,
+        "drafted": 842,
+        "accepted": 163,
+        "acceptance_rate": 0.19358669833729217,
+        "tokens_per_round": 2.782608695652174
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 102.45005987561167,
+      "wall_s": 2.5230160419960157,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 112,
+        "drafted": 649,
+        "accepted": 143,
+        "acceptance_rate": 0.22033898305084745,
+        "tokens_per_round": 2.2857142857142856
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 175.812832278712,
+      "wall_s": 1.481806340998446,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 63,
+        "drafted": 509,
+        "accepted": 192,
+        "acceptance_rate": 0.37721021611001965,
+        "tokens_per_round": 4.063492063492063
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 115.06612957184689,
+      "wall_s": 2.251521138001408,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 100,
+        "drafted": 628,
+        "accepted": 155,
+        "acceptance_rate": 0.24681528662420382,
+        "tokens_per_round": 2.56
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 178.8077088092705,
+      "wall_s": 1.4584199899982195,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 61,
+        "drafted": 612,
+        "accepted": 194,
+        "acceptance_rate": 0.31699346405228757,
+        "tokens_per_round": 4.19672131147541
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 176.43586687770204,
+      "wall_s": 1.4774443790010992,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 61,
+        "drafted": 671,
+        "accepted": 194,
+        "acceptance_rate": 0.28912071535022354,
+        "tokens_per_round": 4.19672131147541
+      }
+    }
+  ],
+  "production": [
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.38711619302725,
+      "wall_s": 3.7064809010043973,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.26278500351611,
+      "wall_s": 3.71202781899774,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.34708227405393,
+      "wall_s": 3.7092468079936225,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.19712761626965,
+      "wall_s": 3.71665330799442,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.19785720189513,
+      "wall_s": 3.715966973999457,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": false,
+      "tokens": 256,
+      "tps": 69.14166604661958,
+      "wall_s": 3.7190236519963946,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 255,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.003921568627451
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 117.52951726863549,
+      "wall_s": 2.2034065109983203,
+      "finish": "length",
+      "sha": "c50d55c0cc45acb67f92b4928370d619db7c85ed80ca54d86def6d6caa9f5edd",
+      "spec": {
+        "rounds": 92,
+        "drafted": 1036,
+        "accepted": 163,
+        "acceptance_rate": 0.15733590733590733,
+        "tokens_per_round": 2.782608695652174
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 102.59483112418862,
+      "wall_s": 2.519041722000111,
+      "finish": "length",
+      "sha": "0a3c6d9df8006a7bf5de29b5457099f1eaeadbc85e6973d867809ed4afbd1347",
+      "spec": {
+        "rounds": 112,
+        "drafted": 631,
+        "accepted": 143,
+        "acceptance_rate": 0.2266244057052298,
+        "tokens_per_round": 2.2857142857142856
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 174.20039911032944,
+      "wall_s": 1.4980375969971647,
+      "finish": "length",
+      "sha": "b3d7bdaa8aadf149c45c01c587885b5ba0a70bd5b6f66b0f58d53d674e24ffdc",
+      "spec": {
+        "rounds": 62,
+        "drafted": 681,
+        "accepted": 193,
+        "acceptance_rate": 0.2834067547723935,
+        "tokens_per_round": 4.129032258064516
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 115.2080262943426,
+      "wall_s": 2.2458031900023343,
+      "finish": "length",
+      "sha": "cdd0eb56e601c17aaa5f3816d6f244ec0e922861c2b1b9dabe7f9b4aad627da7",
+      "spec": {
+        "rounds": 100,
+        "drafted": 628,
+        "accepted": 155,
+        "acceptance_rate": 0.24681528662420382,
+        "tokens_per_round": 2.56
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 178.59416468415995,
+      "wall_s": 1.4597220020004897,
+      "finish": "length",
+      "sha": "e76bb632ea6350496c15b01b82e7a24a51917acaddfe6bbefd9fdd267c0b5a90",
+      "spec": {
+        "rounds": 61,
+        "drafted": 612,
+        "accepted": 194,
+        "acceptance_rate": 0.31699346405228757,
+        "tokens_per_round": 4.19672131147541
+      }
+    },
+    {
+      "draft": true,
+      "tokens": 256,
+      "tps": 175.9260525428572,
+      "wall_s": 1.4827312819979852,
+      "finish": "length",
+      "sha": "ef68832af95ae230cc3bdae43c9d217dbeb007a9056fbf01452452bdd79b4abb",
+      "spec": {
+        "rounds": 63,
+        "drafted": 506,
+        "accepted": 192,
+        "acceptance_rate": 0.3794466403162055,
+        "tokens_per_round": 4.063492063492063
+      }
+    }
+  ]
+}

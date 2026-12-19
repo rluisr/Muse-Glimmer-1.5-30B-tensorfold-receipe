@@ -1,0 +1,3620 @@
+{
+  "quality": [
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "24",
+      "ok": true,
+      "tokens": 58,
+      "sha": "cefd5cfa53eaef17c6ed03a38daab312f0da26733f1510d217732ab573fd75ce",
+      "spec": {
+        "rounds": 57,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0175438596491229
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "225",
+      "ok": true,
+      "tokens": 68,
+      "sha": "b612fae8454b150c52b44a87308dc6a10bcaf32a10044e6fbdffe11957be193e",
+      "spec": {
+        "rounds": 67,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0149253731343284
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "121",
+      "ok": true,
+      "tokens": 50,
+      "sha": "5d2876ef2f415c039712d5452758ac884a5055a20a75ff2a1ba2581305745933",
+      "spec": {
+        "rounds": 49,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0204081632653061
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 38,
+      "sha": "63249702c08c1427f5950c25609d374b089e1069278303a651931f789f4cfec5",
+      "spec": {
+        "rounds": 37,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.027027027027027
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "5月3日",
+      "ok": true,
+      "tokens": 81,
+      "sha": "06d0ceb95b45dc4068d20bf13a7e789dce0296ecf4bd4648f780493b3f979794",
+      "spec": {
+        "rounds": 80,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0125
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "48",
+      "ok": true,
+      "tokens": 98,
+      "sha": "072f29b9f6e6529f144f1350460006bfd28d98a022dce980ad26240529c608e6",
+      "spec": {
+        "rounds": 97,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0103092783505154
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "red bicycle",
+      "ok": true,
+      "tokens": 153,
+      "sha": "c2e0f2aadb9f2dd68356dce0939dd77b7bcc6280df7a1bfdfcee00b80de60608",
+      "spec": {
+        "rounds": 152,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.006578947368421
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "イルカ",
+      "ok": true,
+      "tokens": 91,
+      "sha": "4694d27bd5b7061ece9d943c7e66f69661b6a6e2eee6ad551083fe924943ced6",
+      "spec": {
+        "rounds": 90,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.011111111111111
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "9, 11, 34, 53",
+      "ok": true,
+      "tokens": 65,
+      "sha": "53360f45f5268f85263b223e9f88f72cf295d61a46b705bc00847267430fe841",
+      "spec": {
+        "rounds": 64,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.015625
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "7159",
+      "ok": true,
+      "tokens": 75,
+      "sha": "380c64b5ed71afbe7a9341ef0a1361ffce2d189bc06b25b0399585cbedcd9669",
+      "spec": {
+        "rounds": 74,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0135135135135136
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "東京",
+      "ok": true,
+      "tokens": 96,
+      "sha": "fa2f61cf129b7f3170e5f301b29de0ff9428ee50530478c25c4d21ee42c62ed6",
+      "spec": {
+        "rounds": 95,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0105263157894737
+      }
+    },
+    {
+      "draft": false,
+      "temp": 0,
+      "answer": "print(sum(range(1, 101)))",
+      "ok": true,
+      "tokens": 46,
+      "sha": "43dfe9f00e4885a694508b821d4b21175d5742d957b5cb6810d91a23ca8a336b",
+      "spec": {
+        "rounds": 45,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0222222222222221
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "24",
+      "ok": true,
+      "tokens": 58,
+      "sha": "cefd5cfa53eaef17c6ed03a38daab312f0da26733f1510d217732ab573fd75ce",
+      "spec": {
+        "rounds": 14,
+        "drafted": 146,
+        "accepted": 44,
+        "acceptance_rate": 0.3013698630136986,
+        "tokens_per_round": 4.142857142857143
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "225",
+      "ok": true,
+      "tokens": 68,
+      "sha": "b612fae8454b150c52b44a87308dc6a10bcaf32a10044e6fbdffe11957be193e",
+      "spec": {
+        "rounds": 16,
+        "drafted": 167,
+        "accepted": 55,
+        "acceptance_rate": 0.32934131736526945,
+        "tokens_per_round": 4.25
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "121",
+      "ok": true,
+      "tokens": 50,
+      "sha": "5d2876ef2f415c039712d5452758ac884a5055a20a75ff2a1ba2581305745933",
+      "spec": {
+        "rounds": 10,
+        "drafted": 115,
+        "accepted": 40,
+        "acceptance_rate": 0.34782608695652173,
+        "tokens_per_round": 5.0
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 38,
+      "sha": "63249702c08c1427f5950c25609d374b089e1069278303a651931f789f4cfec5",
+      "spec": {
+        "rounds": 6,
+        "drafted": 66,
+        "accepted": 32,
+        "acceptance_rate": 0.48484848484848486,
+        "tokens_per_round": 6.333333333333333
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "5月3日",
+      "ok": true,
+      "tokens": 81,
+      "sha": "06d0ceb95b45dc4068d20bf13a7e789dce0296ecf4bd4648f780493b3f979794",
+      "spec": {
+        "rounds": 16,
+        "drafted": 178,
+        "accepted": 68,
+        "acceptance_rate": 0.38202247191011235,
+        "tokens_per_round": 5.0625
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "48",
+      "ok": true,
+      "tokens": 98,
+      "sha": "072f29b9f6e6529f144f1350460006bfd28d98a022dce980ad26240529c608e6",
+      "spec": {
+        "rounds": 20,
+        "drafted": 245,
+        "accepted": 77,
+        "acceptance_rate": 0.3142857142857143,
+        "tokens_per_round": 4.9
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "red bicycle",
+      "ok": true,
+      "tokens": 153,
+      "sha": "c2e0f2aadb9f2dd68356dce0939dd77b7bcc6280df7a1bfdfcee00b80de60608",
+      "spec": {
+        "rounds": 34,
+        "drafted": 415,
+        "accepted": 119,
+        "acceptance_rate": 0.28674698795180725,
+        "tokens_per_round": 4.5
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "イルカ",
+      "ok": true,
+      "tokens": 91,
+      "sha": "4694d27bd5b7061ece9d943c7e66f69661b6a6e2eee6ad551083fe924943ced6",
+      "spec": {
+        "rounds": 15,
+        "drafted": 184,
+        "accepted": 79,
+        "acceptance_rate": 0.42934782608695654,
+        "tokens_per_round": 6.066666666666666
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "9, 11, 34, 53",
+      "ok": true,
+      "tokens": 65,
+      "sha": "53360f45f5268f85263b223e9f88f72cf295d61a46b705bc00847267430fe841",
+      "spec": {
+        "rounds": 8,
+        "drafted": 100,
+        "accepted": 60,
+        "acceptance_rate": 0.6,
+        "tokens_per_round": 8.125
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "7159",
+      "ok": true,
+      "tokens": 75,
+      "sha": "380c64b5ed71afbe7a9341ef0a1361ffce2d189bc06b25b0399585cbedcd9669",
+      "spec": {
+        "rounds": 15,
+        "drafted": 198,
+        "accepted": 60,
+        "acceptance_rate": 0.30303030303030304,
+        "tokens_per_round": 5.0
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "東京",
+      "ok": true,
+      "tokens": 96,
+      "sha": "fa2f61cf129b7f3170e5f301b29de0ff9428ee50530478c25c4d21ee42c62ed6",
+      "spec": {
+        "rounds": 17,
+        "drafted": 225,
+        "accepted": 78,
+        "acceptance_rate": 0.3466666666666667,
+        "tokens_per_round": 5.647058823529412
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0,
+      "answer": "print(sum(range(1, 101)))",
+      "ok": true,
+      "tokens": 46,
+      "sha": "43dfe9f00e4885a694508b821d4b21175d5742d957b5cb6810d91a23ca8a336b",
+      "spec": {
+        "rounds": 7,
+        "drafted": 91,
+        "accepted": 42,
+        "acceptance_rate": 0.46153846153846156,
+        "tokens_per_round": 6.571428571428571
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0.6,
+      "answer": "24",
+      "ok": true,
+      "tokens": 63,
+      "sha": "19ef1e48fa5222891a702292cb96af543f52677372177db8805cbc8df47baa4b",
+      "spec": {
+        "rounds": 16,
+        "drafted": 105,
+        "accepted": 47,
+        "acceptance_rate": 0.44761904761904764,
+        "tokens_per_round": 3.9375
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0.6,
+      "answer": "225",
+      "ok": true,
+      "tokens": 61,
+      "sha": "efeab24b704e929f2ea5745ca3f78363202754c058989df9c9f2ab4db73246ff",
+      "spec": {
+        "rounds": 15,
+        "drafted": 110,
+        "accepted": 46,
+        "acceptance_rate": 0.41818181818181815,
+        "tokens_per_round": 4.066666666666666
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0.6,
+      "answer": "121",
+      "ok": true,
+      "tokens": 67,
+      "sha": "079a7f85911947ef39bd0289d9f413da318c45877ca439487661c2f88f95303a",
+      "spec": {
+        "rounds": 15,
+        "drafted": 136,
+        "accepted": 52,
+        "acceptance_rate": 0.38235294117647056,
+        "tokens_per_round": 4.466666666666667
+      }
+    },
+    {
+      "draft": true,
+      "temp": 0.6,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 38,
+      "sha": "83bf5ca2610de0c36b2153e7665ccfc7c7db82bd8f36ce10956093f7f8c97387",
+      "spec": {
+        "rounds": 8,
+        "drafted": 54,
+        "accepted": 33,
+        "acceptance_rate": 0.6111111111111112,
+        "tokens_per_round": 4.75
+      }
+    }
+  ],
+  "mixed": [
+    "matched 18 mixed requests",
+    "matched 3 sampled requests"
+  ],
+  "steady": {
+    "prompt": "Write a detailed technical handbook in English for building and testing a small SQL database in Python from scratch. Write at least 6000 words across 15 chapters, include a complete implementation with comments, examples and a separate test suite. Start with the actual handbook.",
+    "wall_s": 30.154330372002732,
+    "tokens": 4729,
+    "finish": "deadline",
+    "spec": {
+      "rounds": 1259,
+      "drafted": 10902,
+      "accepted": 3469,
+      "acceptance_rate": 0.31819849568886444,
+      "tokens_per_round": 3.756155679110405
+    },
+    "token_sha256": "e1996f5e3d8253caae61003860a27277eea0234865827887a11b188436b65674",
+    "seconds": 30.116955492,
+    "tokens_per_second": 156.98797978620064,
+    "prefill_seconds": 0.027530499,
+    "time_to_first_token": 0.029544667
+  },
+  "steady-recipe": {
+    "prompt": "Write a detailed technical handbook in English for building and testing a small SQL database in Python from scratch. Write at least 6000 words across 15 chapters, include a complete implementation with comments, examples and a separate test suite. Start with the actual handbook.",
+    "wall_s": 30.14247536599578,
+    "tokens": 4646,
+    "finish": "deadline",
+    "spec": {
+      "rounds": 1248,
+      "drafted": 11316,
+      "accepted": 3397,
+      "acceptance_rate": 0.3001944149876281,
+      "tokens_per_round": 3.72275641025641
+    },
+    "token_sha256": "bac544fbebe530aca15fccbc71e132f6d7bc69fd6309ca519e8d86d6c8738e03",
+    "seconds": 30.105331156,
+    "tokens_per_second": 154.29160954684434,
+    "prefill_seconds": 0.027596157,
+    "time_to_first_token": 0.030206604
+  },
+  "recall-recipe": [
+    {
+      "index": 0,
+      "expected": "AMBER-5436",
+      "answer": "AMBER-5436",
+      "found": true,
+      "seconds": 8.498,
+      "usage": {
+        "prompt_tokens": 55295,
+        "completion_tokens": 41,
+        "total_tokens": 55336,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "sampled-draft-pact-ab": [
+    {
+      "which": 0,
+      "draft": false,
+      "sha": "4ba5c56111e29fecce62dd4d485bb428ee96f3b237f638b63a0cdf28096a9113",
+      "n": 128,
+      "tps": 66.46597055770614,
+      "wall": 1.9389109830008238,
+      "spec": {
+        "rounds": 127,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0078740157480315
+      }
+    },
+    {
+      "which": 0,
+      "draft": true,
+      "sha": "4ba5c56111e29fecce62dd4d485bb428ee96f3b237f638b63a0cdf28096a9113",
+      "n": 128,
+      "tps": 163.7815580157629,
+      "wall": 0.8059118320015841,
+      "spec": {
+        "rounds": 25,
+        "drafted": 256,
+        "accepted": 102,
+        "acceptance_rate": 0.3984375,
+        "tokens_per_round": 5.12
+      }
+    },
+    {
+      "which": 1,
+      "draft": true,
+      "sha": "9f6b39c2210d343cbde49093038467a18e2f9207b6162d5f9bb765f8c1ac8ad1",
+      "n": 128,
+      "tps": 110.78966473715357,
+      "wall": 1.175748146000842,
+      "spec": {
+        "rounds": 43,
+        "drafted": 282,
+        "accepted": 84,
+        "acceptance_rate": 0.2978723404255319,
+        "tokens_per_round": 2.9767441860465116
+      }
+    },
+    {
+      "which": 1,
+      "draft": false,
+      "sha": "9f6b39c2210d343cbde49093038467a18e2f9207b6162d5f9bb765f8c1ac8ad1",
+      "n": 128,
+      "tps": 66.3211329374064,
+      "wall": 1.9435387379999156,
+      "spec": {
+        "rounds": 127,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0078740157480315
+      }
+    },
+    {
+      "which": 2,
+      "draft": false,
+      "sha": "d010d61b1238295e5978dd9aa39745e90e7b5b034f75f2a21c13971634979e08",
+      "n": 128,
+      "tps": 66.23986886567225,
+      "wall": 1.9472931499985862,
+      "spec": {
+        "rounds": 127,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0078740157480315
+      }
+    },
+    {
+      "which": 2,
+      "draft": true,
+      "sha": "d010d61b1238295e5978dd9aa39745e90e7b5b034f75f2a21c13971634979e08",
+      "n": 128,
+      "tps": 217.29600022653534,
+      "wall": 0.6154703349966439,
+      "spec": {
+        "rounds": 18,
+        "drafted": 209,
+        "accepted": 109,
+        "acceptance_rate": 0.5215311004784688,
+        "tokens_per_round": 7.111111111111111
+      }
+    }
+  ],
+  "sampled-before": [
+    {
+      "which": 0,
+      "draft": false,
+      "n": 128,
+      "tps": 75.45546582758604,
+      "wall": 1.814250217001245,
+      "finish": "length"
+    },
+    {
+      "which": 1,
+      "draft": false,
+      "n": 128,
+      "tps": 75.8795152792665,
+      "wall": 1.7991594089980936,
+      "finish": "length"
+    },
+    {
+      "which": 2,
+      "draft": false,
+      "n": 128,
+      "tps": 75.33635904715523,
+      "wall": 1.8356151129992213,
+      "finish": "length"
+    }
+  ],
+  "sampled-production": [
+    {
+      "which": 0,
+      "draft": false,
+      "sha": "4ba5c56111e29fecce62dd4d485bb428ee96f3b237f638b63a0cdf28096a9113",
+      "n": 128,
+      "tps": 66.05354287598946,
+      "wall": 1.9532125670011737,
+      "spec": {
+        "rounds": 127,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0078740157480315
+      }
+    },
+    {
+      "which": 0,
+      "draft": true,
+      "sha": "4ba5c56111e29fecce62dd4d485bb428ee96f3b237f638b63a0cdf28096a9113",
+      "n": 128,
+      "tps": 162.48782109000823,
+      "wall": 0.8150601529996493,
+      "spec": {
+        "rounds": 26,
+        "drafted": 231,
+        "accepted": 101,
+        "acceptance_rate": 0.43722943722943725,
+        "tokens_per_round": 4.923076923076923
+      }
+    },
+    {
+      "which": 1,
+      "draft": true,
+      "sha": "9f6b39c2210d343cbde49093038467a18e2f9207b6162d5f9bb765f8c1ac8ad1",
+      "n": 128,
+      "tps": 104.99351930808953,
+      "wall": 1.2405502000037814,
+      "spec": {
+        "rounds": 44,
+        "drafted": 279,
+        "accepted": 83,
+        "acceptance_rate": 0.2974910394265233,
+        "tokens_per_round": 2.909090909090909
+      }
+    },
+    {
+      "which": 1,
+      "draft": false,
+      "sha": "9f6b39c2210d343cbde49093038467a18e2f9207b6162d5f9bb765f8c1ac8ad1",
+      "n": 128,
+      "tps": 65.99876916972576,
+      "wall": 1.9562065019999864,
+      "spec": {
+        "rounds": 127,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0078740157480315
+      }
+    },
+    {
+      "which": 2,
+      "draft": false,
+      "sha": "d010d61b1238295e5978dd9aa39745e90e7b5b034f75f2a21c13971634979e08",
+      "n": 128,
+      "tps": 65.9059142487418,
+      "wall": 1.9596915849979268,
+      "spec": {
+        "rounds": 127,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "tokens_per_round": 1.0078740157480315
+      }
+    },
+    {
+      "which": 2,
+      "draft": true,
+      "sha": "d010d61b1238295e5978dd9aa39745e90e7b5b034f75f2a21c13971634979e08",
+      "n": 128,
+      "tps": 216.96610908227393,
+      "wall": 0.6191106760015828,
+      "spec": {
+        "rounds": 18,
+        "drafted": 199,
+        "accepted": 109,
+        "acceptance_rate": 0.5477386934673367,
+        "tokens_per_round": 7.111111111111111
+      }
+    }
+  ],
+  "before": [
+    {
+      "temp": 0,
+      "answer": "24",
+      "ok": true,
+      "tokens": 51,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "225",
+      "ok": true,
+      "tokens": 57,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "121",
+      "ok": true,
+      "tokens": 87,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 43,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "5月3日",
+      "ok": true,
+      "tokens": 99,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "48",
+      "ok": true,
+      "tokens": 59,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "Red bicycle",
+      "ok": true,
+      "tokens": 129,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "イルカ",
+      "ok": true,
+      "tokens": 89,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "9, 11, 34, 53",
+      "ok": true,
+      "tokens": 96,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "7159",
+      "ok": true,
+      "tokens": 73,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "東京",
+      "ok": true,
+      "tokens": 117,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "print(sum(range(1, 101)))",
+      "ok": true,
+      "tokens": 58,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "24",
+      "ok": true,
+      "tokens": 51,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "225",
+      "ok": true,
+      "tokens": 57,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "121",
+      "ok": true,
+      "tokens": 87,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 43,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "5月3日",
+      "ok": true,
+      "tokens": 99,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "48",
+      "ok": true,
+      "tokens": 59,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "Red bicycle",
+      "ok": true,
+      "tokens": 129,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "イルカ",
+      "ok": true,
+      "tokens": 89,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "9, 11, 34, 53",
+      "ok": true,
+      "tokens": 96,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "7159",
+      "ok": true,
+      "tokens": 73,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "東京",
+      "ok": true,
+      "tokens": 117,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "print(sum(range(1, 101)))",
+      "ok": true,
+      "tokens": 58,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "24",
+      "ok": true,
+      "tokens": 61,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "225",
+      "ok": true,
+      "tokens": 57,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "121",
+      "ok": true,
+      "tokens": 55,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 31,
+      "sha": null,
+      "requested_draft": false,
+      "draft": false
+    }
+  ],
+  "nv-verified": [
+    {
+      "temp": 0,
+      "answer": "24",
+      "ok": true,
+      "tokens": 49,
+      "sha": "d45507a1f69b8d9451401ba9ade11804c544d410ce05db77da42730370af7418",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "225",
+      "ok": true,
+      "tokens": 43,
+      "sha": "8fc7e8465c0851b34de56b2a64e3bd0932412318b620e57cb4b23d87959446ad",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "121",
+      "ok": true,
+      "tokens": 54,
+      "sha": "fdf605be2fb99b7ed9a3f91019d7961bc13e04255dcf470478bf4b1d83d2e684",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 30,
+      "sha": "53e492895ff93f2fddc7878dd97467a30c0c57e20c3c64736be1cfd80a4c6877",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "5月3日",
+      "ok": true,
+      "tokens": 81,
+      "sha": "1bfe2f4ece79bc575c80c2249e9e7074c63c1ff2f13efabefb1a6c4f2644f451",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "48",
+      "ok": true,
+      "tokens": 56,
+      "sha": "aa5bf4735d80432d893205484394ff1e114837d7eee22b03cad271099bf19761",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "red bicycle",
+      "ok": true,
+      "tokens": 109,
+      "sha": "c27c7a264be13f34e9dc6cc0fff8a2514d48ce4b78dd2500b9e7cf1af57134fb",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "イルカ",
+      "ok": true,
+      "tokens": 69,
+      "sha": "0760f92a3a0a3788771c6dd7744dc25a419a8bdc13572beb4487af3b06c9d2d8",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "9, 11, 34, 53",
+      "ok": true,
+      "tokens": 54,
+      "sha": "2ad2d5a388b8aaa85095f2f8530e02b765f0674325978005b73d1c8238bbd2e6",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "7159",
+      "ok": true,
+      "tokens": 89,
+      "sha": "a9449a00c11b4aa03b68cd0f20a928df2a1fc6a942a21f4432601ada6861ed52",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "東京",
+      "ok": true,
+      "tokens": 66,
+      "sha": "1cb34e5b46bd46c9bc786f24185e2478ae97eb5c0cff079ed867d9a2268594d1",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "print(sum(range(1, 101)))",
+      "ok": true,
+      "tokens": 50,
+      "sha": "c79039c4674c592d14f7d85e099b26db41c4108489348178db9de471305585d8",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "24",
+      "ok": true,
+      "tokens": 49,
+      "sha": "d45507a1f69b8d9451401ba9ade11804c544d410ce05db77da42730370af7418",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "225",
+      "ok": true,
+      "tokens": 43,
+      "sha": "8fc7e8465c0851b34de56b2a64e3bd0932412318b620e57cb4b23d87959446ad",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "121",
+      "ok": true,
+      "tokens": 54,
+      "sha": "fdf605be2fb99b7ed9a3f91019d7961bc13e04255dcf470478bf4b1d83d2e684",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 30,
+      "sha": "53e492895ff93f2fddc7878dd97467a30c0c57e20c3c64736be1cfd80a4c6877",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "5月3日",
+      "ok": true,
+      "tokens": 81,
+      "sha": "1bfe2f4ece79bc575c80c2249e9e7074c63c1ff2f13efabefb1a6c4f2644f451",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "48",
+      "ok": true,
+      "tokens": 56,
+      "sha": "aa5bf4735d80432d893205484394ff1e114837d7eee22b03cad271099bf19761",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "red bicycle",
+      "ok": true,
+      "tokens": 109,
+      "sha": "c27c7a264be13f34e9dc6cc0fff8a2514d48ce4b78dd2500b9e7cf1af57134fb",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "イルカ",
+      "ok": true,
+      "tokens": 69,
+      "sha": "0760f92a3a0a3788771c6dd7744dc25a419a8bdc13572beb4487af3b06c9d2d8",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "9, 11, 34, 53",
+      "ok": true,
+      "tokens": 54,
+      "sha": "2ad2d5a388b8aaa85095f2f8530e02b765f0674325978005b73d1c8238bbd2e6",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "7159",
+      "ok": true,
+      "tokens": 89,
+      "sha": "a9449a00c11b4aa03b68cd0f20a928df2a1fc6a942a21f4432601ada6861ed52",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "東京",
+      "ok": true,
+      "tokens": 66,
+      "sha": "1cb34e5b46bd46c9bc786f24185e2478ae97eb5c0cff079ed867d9a2268594d1",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "print(sum(range(1, 101)))",
+      "ok": true,
+      "tokens": 50,
+      "sha": "c79039c4674c592d14f7d85e099b26db41c4108489348178db9de471305585d8",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "24",
+      "ok": true,
+      "tokens": 49,
+      "sha": "4c31ec89a37d05651434dfa0c02f1f4092e21f5f963352c8950f3c9755c6bf29",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "225",
+      "ok": true,
+      "tokens": 75,
+      "sha": "2af8567718e2c3c8e3ca391f09c8cd7dc48766441f5465a6c2aae3e612591ab1",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "121",
+      "ok": true,
+      "tokens": 57,
+      "sha": "ce00d0abb36d8c55d54c8ab280857f752c4ba09933b75c30e9fa831e0a5c5fab",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 30,
+      "sha": "042789e0c361760582f482ea017cc4198b1b36ce73694e42c47620be3357c295",
+      "requested_draft": true,
+      "draft": false
+    }
+  ],
+  "exl3-verified": [
+    {
+      "temp": 0,
+      "answer": "24",
+      "ok": true,
+      "tokens": 51,
+      "sha": "69779b3bbeb44ae4c03c4e6cb453cdedcf589d487e402bfc2541801996c5eea8",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "225",
+      "ok": true,
+      "tokens": 56,
+      "sha": "ac153778d450ad043c634d4ad8f3124ad30cc09047a1424b808c42b986d11ffa",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "121",
+      "ok": true,
+      "tokens": 52,
+      "sha": "6cc70caf85150b0edbb8675ad0f0ca53f5829bc5819c7ce3e29e00f65f949adb",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 41,
+      "sha": "7142af159ffd6003ac1b6949d9784c37f0dba08ff1812d04a921f991a759f8df",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "5月3日",
+      "ok": true,
+      "tokens": 88,
+      "sha": "9770214a28a503ca633041f28e2052cb8a2168690e8fce54b5d66eec95a29bc8",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "48",
+      "ok": true,
+      "tokens": 58,
+      "sha": "3b5e6ec0dba40c32cb19c3b007ad0a5141a2b4b3cd0a4a4e306390ff8973a3d3",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "The red bicycle",
+      "ok": false,
+      "tokens": 162,
+      "sha": "6f49c05e408fd23bee0a6e90cf0f96d45917661504c1a5335afcdd012c94e84d",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "イルカ",
+      "ok": true,
+      "tokens": 80,
+      "sha": "d52878691aecb67ce39660f7ea3ddf85d84c1ae286c000f9454e6e78e8a09763",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "9, 11, 34, 53",
+      "ok": true,
+      "tokens": 57,
+      "sha": "1f2c192533dba023ca123ecae6141bd9b45d8d2b7b0b3d894147fb989c151b79",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "7159",
+      "ok": true,
+      "tokens": 98,
+      "sha": "dd168107be44c0fc7981d0bc498d99ed61350f1b6579736d697758855bb10063",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "東京",
+      "ok": true,
+      "tokens": 73,
+      "sha": "022cbddf439cd4b5731d4d4853991467e76d913d4c52e429ccb1461f54df9157",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "print(sum(range(1, 101)))",
+      "ok": true,
+      "tokens": 67,
+      "sha": "d92bff95d5477a6e9adefb6c8960643b0ee9c25a5508a7d90a8f2313a782adc3",
+      "requested_draft": false,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "24",
+      "ok": true,
+      "tokens": 51,
+      "sha": "69779b3bbeb44ae4c03c4e6cb453cdedcf589d487e402bfc2541801996c5eea8",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "225",
+      "ok": true,
+      "tokens": 56,
+      "sha": "ac153778d450ad043c634d4ad8f3124ad30cc09047a1424b808c42b986d11ffa",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "121",
+      "ok": true,
+      "tokens": 52,
+      "sha": "6cc70caf85150b0edbb8675ad0f0ca53f5829bc5819c7ce3e29e00f65f949adb",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 41,
+      "sha": "7142af159ffd6003ac1b6949d9784c37f0dba08ff1812d04a921f991a759f8df",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "5月3日",
+      "ok": true,
+      "tokens": 88,
+      "sha": "9770214a28a503ca633041f28e2052cb8a2168690e8fce54b5d66eec95a29bc8",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "48",
+      "ok": true,
+      "tokens": 58,
+      "sha": "3b5e6ec0dba40c32cb19c3b007ad0a5141a2b4b3cd0a4a4e306390ff8973a3d3",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "The red bicycle",
+      "ok": false,
+      "tokens": 162,
+      "sha": "6f49c05e408fd23bee0a6e90cf0f96d45917661504c1a5335afcdd012c94e84d",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "イルカ",
+      "ok": true,
+      "tokens": 80,
+      "sha": "d52878691aecb67ce39660f7ea3ddf85d84c1ae286c000f9454e6e78e8a09763",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "9, 11, 34, 53",
+      "ok": true,
+      "tokens": 57,
+      "sha": "1f2c192533dba023ca123ecae6141bd9b45d8d2b7b0b3d894147fb989c151b79",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "7159",
+      "ok": true,
+      "tokens": 98,
+      "sha": "dd168107be44c0fc7981d0bc498d99ed61350f1b6579736d697758855bb10063",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "東京",
+      "ok": true,
+      "tokens": 73,
+      "sha": "022cbddf439cd4b5731d4d4853991467e76d913d4c52e429ccb1461f54df9157",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0,
+      "answer": "print(sum(range(1, 101)))",
+      "ok": true,
+      "tokens": 67,
+      "sha": "d92bff95d5477a6e9adefb6c8960643b0ee9c25a5508a7d90a8f2313a782adc3",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "24",
+      "ok": true,
+      "tokens": 34,
+      "sha": "a54b67f476f994434eebff7b86961a9a2740f3a2b4a2820b45433756fe650c7d",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "225",
+      "ok": true,
+      "tokens": 52,
+      "sha": "32cd3a680dbb39ad1fb0df565187941704d5ca905b2b5141c6eea2f3828e1389",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "121",
+      "ok": true,
+      "tokens": 64,
+      "sha": "65b83de58bb2651b8563eb676a52053c6a3abc8a48118f7ed70e5dd989b4f6dc",
+      "requested_draft": true,
+      "draft": false
+    },
+    {
+      "temp": 0.6,
+      "answer": "Paris",
+      "ok": true,
+      "tokens": 46,
+      "sha": "675294f6c822f63afc99cb998e7fc7bdcbd2caa4da93b338e67472d599e5c1c5",
+      "requested_draft": true,
+      "draft": false
+    }
+  ],
+  "recall-34k": [
+    {
+      "index": 0,
+      "expected": "AMBER-5436",
+      "answer": "AMBER-5436",
+      "found": true,
+      "seconds": 9.725,
+      "usage": {
+        "prompt_tokens": 34895,
+        "completion_tokens": 41,
+        "total_tokens": 34936,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    },
+    {
+      "index": 1,
+      "expected": "PEACH-9728",
+      "answer": "PEACH-9728",
+      "found": true,
+      "seconds": 5.747,
+      "usage": {
+        "prompt_tokens": 34895,
+        "completion_tokens": 41,
+        "total_tokens": 34936,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "recall-130k": [
+    {
+      "index": 0,
+      "expected": "AMBER-5436",
+      "answer": "AMBER-5436",
+      "found": true,
+      "seconds": 56.02,
+      "usage": {
+        "prompt_tokens": 130095,
+        "completion_tokens": 41,
+        "total_tokens": 130136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    },
+    {
+      "index": 1,
+      "expected": "PEACH-9728",
+      "answer": "PEACH-9728",
+      "found": true,
+      "seconds": 30.233,
+      "usage": {
+        "prompt_tokens": 130095,
+        "completion_tokens": 41,
+        "total_tokens": 130136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "recall-526k": [
+    {
+      "index": 0,
+      "expected": "AMBER-5436",
+      "answer": "AMBER-5436",
+      "found": true,
+      "seconds": 288.032,
+      "usage": {
+        "prompt_tokens": 526195,
+        "completion_tokens": 41,
+        "total_tokens": 526236,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "recall-1030k": [
+    {
+      "index": 0,
+      "expected": "AMBER-5436",
+      "answer": "AMBER-5436",
+      "found": true,
+      "seconds": 1030.736,
+      "usage": {
+        "prompt_tokens": 1030925,
+        "completion_tokens": 41,
+        "total_tokens": 1030966,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    },
+    {
+      "index": 1,
+      "expected": "PEACH-9728",
+      "answer": "PEACH-9728",
+      "found": true,
+      "seconds": 2005.411,
+      "usage": {
+        "prompt_tokens": 1030925,
+        "completion_tokens": 41,
+        "total_tokens": 1030966,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "free_mib": {
+    "recall-34k": 45200,
+    "recall-130k": 45200,
+    "recall-526k": 45200,
+    "recall-1030k": 45200
+  },
+  "vram_samples": {
+    "recall-34k": {
+      "samples": 3,
+      "min_mib": 45200,
+      "max_mib": 45200,
+      "max_active": 2
+    },
+    "recall-130k": {
+      "samples": 18,
+      "min_mib": 45200,
+      "max_mib": 45200,
+      "max_active": 2
+    },
+    "recall-526k": {
+      "samples": 95,
+      "min_mib": 45200,
+      "max_mib": 45200,
+      "max_active": 1
+    },
+    "recall-1030k": {
+      "samples": 660,
+      "min_mib": 45200,
+      "max_mib": 45200,
+      "max_active": 2
+    }
+  },
+  "measurements": {
+    "columns": [
+      "sm_mhz",
+      "memory_mhz",
+      "watts",
+      "temperature_c",
+      "free_mib"
+    ],
+    "interval_ms": 200,
+    "production": [
+      [
+        2272.0,
+        13365.0,
+        71.89,
+        37.59,
+        45200.0
+      ],
+      [
+        2272.0,
+        13365.0,
+        71.89,
+        37.61,
+        45200.0
+      ],
+      [
+        2205.0,
+        13365.0,
+        102.95,
+        42.73,
+        45200.0
+      ],
+      [
+        1867.0,
+        13365.0,
+        123.3,
+        42.43,
+        45200.0
+      ],
+      [
+        1755.0,
+        13365.0,
+        203.22,
+        42.0,
+        45200.0
+      ],
+      [
+        1755.0,
+        13365.0,
+        203.22,
+        42.0,
+        45200.0
+      ],
+      [
+        1972.0,
+        13365.0,
+        216.45,
+        42.09,
+        45200.0
+      ],
+      [
+        1942.0,
+        13365.0,
+        301.37,
+        42.21,
+        45200.0
+      ],
+      [
+        1912.0,
+        13365.0,
+        300.08,
+        42.49,
+        45200.0
+      ],
+      [
+        1935.0,
+        13365.0,
+        300.55,
+        42.67,
+        45200.0
+      ],
+      [
+        1935.0,
+        13365.0,
+        300.55,
+        42.67,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        293.2,
+        43.62,
+        45200.0
+      ],
+      [
+        2040.0,
+        13365.0,
+        296.01,
+        43.68,
+        45200.0
+      ],
+      [
+        2062.0,
+        13365.0,
+        296.51,
+        43.84,
+        45200.0
+      ],
+      [
+        2032.0,
+        13365.0,
+        296.27,
+        43.59,
+        45200.0
+      ],
+      [
+        2032.0,
+        13365.0,
+        296.27,
+        43.59,
+        45200.0
+      ],
+      [
+        2032.0,
+        13365.0,
+        304.54,
+        43.74,
+        45200.0
+      ],
+      [
+        2040.0,
+        13365.0,
+        301.57,
+        44.05,
+        45200.0
+      ],
+      [
+        2040.0,
+        13365.0,
+        301.58,
+        45.58,
+        45200.0
+      ],
+      [
+        1642.0,
+        13365.0,
+        300.03,
+        44.48,
+        45200.0
+      ],
+      [
+        1642.0,
+        13365.0,
+        300.03,
+        44.48,
+        45200.0
+      ],
+      [
+        1875.0,
+        13365.0,
+        299.87,
+        44.63,
+        45200.0
+      ],
+      [
+        2025.0,
+        13365.0,
+        299.68,
+        44.97,
+        45200.0
+      ],
+      [
+        2017.0,
+        13365.0,
+        298.79,
+        45.06,
+        45200.0
+      ],
+      [
+        2010.0,
+        13365.0,
+        301.17,
+        45.4,
+        45200.0
+      ],
+      [
+        2010.0,
+        13365.0,
+        301.17,
+        45.4,
+        45200.0
+      ],
+      [
+        1942.0,
+        13365.0,
+        301.63,
+        45.25,
+        45200.0
+      ],
+      [
+        1927.0,
+        13365.0,
+        301.3,
+        45.34,
+        45200.0
+      ],
+      [
+        1920.0,
+        13365.0,
+        301.12,
+        45.7,
+        45200.0
+      ],
+      [
+        1957.0,
+        13365.0,
+        299.59,
+        45.77,
+        45200.0
+      ],
+      [
+        1957.0,
+        13365.0,
+        299.59,
+        45.77,
+        45200.0
+      ],
+      [
+        1890.0,
+        13365.0,
+        299.07,
+        45.83,
+        45200.0
+      ],
+      [
+        1995.0,
+        13365.0,
+        298.8,
+        45.92,
+        45200.0
+      ],
+      [
+        2010.0,
+        13365.0,
+        298.85,
+        46.13,
+        45200.0
+      ],
+      [
+        2025.0,
+        13365.0,
+        298.92,
+        46.41,
+        45200.0
+      ],
+      [
+        2025.0,
+        13365.0,
+        298.92,
+        46.41,
+        45200.0
+      ],
+      [
+        2047.0,
+        13365.0,
+        297.7,
+        48.09,
+        45200.0
+      ],
+      [
+        1875.0,
+        13365.0,
+        301.21,
+        48.12,
+        45200.0
+      ],
+      [
+        1650.0,
+        13365.0,
+        300.15,
+        47.08,
+        45200.0
+      ],
+      [
+        2010.0,
+        13365.0,
+        300.61,
+        46.99,
+        45200.0
+      ],
+      [
+        2010.0,
+        13365.0,
+        300.61,
+        46.99,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        300.51,
+        47.14,
+        45200.0
+      ],
+      [
+        2010.0,
+        13365.0,
+        298.88,
+        47.18,
+        45200.0
+      ],
+      [
+        1995.0,
+        13365.0,
+        300.72,
+        47.42,
+        45200.0
+      ],
+      [
+        1920.0,
+        13365.0,
+        300.76,
+        47.45,
+        45200.0
+      ],
+      [
+        1920.0,
+        13365.0,
+        300.76,
+        47.45,
+        45200.0
+      ],
+      [
+        1905.0,
+        13365.0,
+        301.17,
+        47.63,
+        45200.0
+      ],
+      [
+        1905.0,
+        13365.0,
+        300.94,
+        47.88,
+        45200.0
+      ],
+      [
+        1942.0,
+        13365.0,
+        301.24,
+        47.94,
+        45200.0
+      ],
+      [
+        1950.0,
+        13365.0,
+        299.37,
+        48.12,
+        45200.0
+      ],
+      [
+        1950.0,
+        13365.0,
+        299.37,
+        48.12,
+        45200.0
+      ],
+      [
+        1890.0,
+        13365.0,
+        299.15,
+        48.52,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        299.13,
+        48.46,
+        45200.0
+      ],
+      [
+        1995.0,
+        13365.0,
+        299.03,
+        48.59,
+        45200.0
+      ],
+      [
+        2002.0,
+        13365.0,
+        300.04,
+        48.59,
+        45200.0
+      ],
+      [
+        2002.0,
+        13365.0,
+        300.04,
+        48.59,
+        45200.0
+      ],
+      [
+        2002.0,
+        13365.0,
+        300.89,
+        48.59,
+        45200.0
+      ],
+      [
+        2002.0,
+        13365.0,
+        299.82,
+        49.11,
+        45200.0
+      ],
+      [
+        1920.0,
+        13365.0,
+        300.36,
+        49.11,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        300.22,
+        49.14,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        300.22,
+        49.14,
+        45200.0
+      ],
+      [
+        1965.0,
+        13365.0,
+        298.94,
+        49.29,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        300.47,
+        49.5,
+        45200.0
+      ],
+      [
+        1957.0,
+        13365.0,
+        300.6,
+        49.47,
+        45200.0
+      ],
+      [
+        1920.0,
+        13365.0,
+        300.5,
+        49.57,
+        45200.0
+      ],
+      [
+        1920.0,
+        13365.0,
+        300.5,
+        49.57,
+        45200.0
+      ],
+      [
+        1912.0,
+        13365.0,
+        301.38,
+        49.66,
+        45200.0
+      ],
+      [
+        1920.0,
+        13365.0,
+        298.69,
+        49.96,
+        45200.0
+      ],
+      [
+        1890.0,
+        13365.0,
+        299.38,
+        49.96,
+        45200.0
+      ],
+      [
+        1942.0,
+        13365.0,
+        299.26,
+        50.18,
+        45200.0
+      ],
+      [
+        1942.0,
+        13365.0,
+        299.26,
+        50.18,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        299.04,
+        50.18,
+        45200.0
+      ],
+      [
+        2002.0,
+        13365.0,
+        298.89,
+        50.27,
+        45200.0
+      ],
+      [
+        2017.0,
+        13365.0,
+        299.17,
+        50.42,
+        45200.0
+      ],
+      [
+        2040.0,
+        13365.0,
+        300.61,
+        52.2,
+        45200.0
+      ],
+      [
+        2040.0,
+        13365.0,
+        300.61,
+        52.2,
+        45200.0
+      ],
+      [
+        1740.0,
+        13365.0,
+        299.54,
+        51.1,
+        45200.0
+      ],
+      [
+        1770.0,
+        13365.0,
+        300.36,
+        50.88,
+        45200.0
+      ],
+      [
+        1995.0,
+        13365.0,
+        300.69,
+        51.0,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        299.4,
+        51.07,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        299.4,
+        51.07,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        299.4,
+        52.05,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        300.65,
+        51.28,
+        45200.0
+      ],
+      [
+        1942.0,
+        13365.0,
+        300.77,
+        51.31,
+        45200.0
+      ],
+      [
+        1905.0,
+        13365.0,
+        300.71,
+        51.43,
+        45200.0
+      ],
+      [
+        1905.0,
+        13365.0,
+        300.71,
+        51.43,
+        45200.0
+      ],
+      [
+        1897.0,
+        13365.0,
+        300.88,
+        51.59,
+        45200.0
+      ],
+      [
+        1912.0,
+        13365.0,
+        300.09,
+        52.29,
+        45200.0
+      ],
+      [
+        1905.0,
+        13365.0,
+        299.3,
+        51.93,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        298.96,
+        52.02,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        298.96,
+        52.02,
+        45200.0
+      ],
+      [
+        1995.0,
+        13365.0,
+        299.08,
+        52.11,
+        45200.0
+      ],
+      [
+        1995.0,
+        13365.0,
+        299.49,
+        52.48,
+        45200.0
+      ],
+      [
+        2010.0,
+        13365.0,
+        300.02,
+        52.32,
+        45200.0
+      ],
+      [
+        2025.0,
+        13365.0,
+        300.7,
+        53.86,
+        45200.0
+      ],
+      [
+        2025.0,
+        13365.0,
+        300.7,
+        53.86,
+        45200.0
+      ],
+      [
+        1672.0,
+        13365.0,
+        299.72,
+        52.57,
+        45200.0
+      ],
+      [
+        1777.0,
+        13365.0,
+        300.3,
+        52.6,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        300.33,
+        52.69,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        299.24,
+        52.75,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        299.24,
+        52.75,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        299.38,
+        53.82,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        300.56,
+        53.06,
+        45200.0
+      ],
+      [
+        1905.0,
+        13365.0,
+        300.9,
+        52.96,
+        45200.0
+      ],
+      [
+        1882.0,
+        13365.0,
+        300.87,
+        53.06,
+        45200.0
+      ],
+      [
+        1882.0,
+        13365.0,
+        300.87,
+        53.06,
+        45200.0
+      ],
+      [
+        1875.0,
+        13365.0,
+        300.7,
+        53.15,
+        45200.0
+      ],
+      [
+        1905.0,
+        13365.0,
+        299.93,
+        54.71,
+        45200.0
+      ],
+      [
+        1897.0,
+        13365.0,
+        299.41,
+        53.58,
+        45200.0
+      ],
+      [
+        1972.0,
+        13365.0,
+        299.27,
+        53.52,
+        45200.0
+      ],
+      [
+        1972.0,
+        13365.0,
+        299.27,
+        53.52,
+        45200.0
+      ],
+      [
+        1980.0,
+        13365.0,
+        299.2,
+        53.58,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        301.43,
+        53.76,
+        45200.0
+      ],
+      [
+        2010.0,
+        13365.0,
+        299.76,
+        55.08,
+        45200.0
+      ],
+      [
+        1912.0,
+        13365.0,
+        300.76,
+        55.36,
+        45200.0
+      ],
+      [
+        1912.0,
+        13365.0,
+        300.76,
+        55.36,
+        45200.0
+      ],
+      [
+        1597.0,
+        13365.0,
+        299.95,
+        54.34,
+        45200.0
+      ],
+      [
+        1987.0,
+        13365.0,
+        300.47,
+        54.16,
+        45200.0
+      ],
+      [
+        1972.0,
+        13365.0,
+        299.73,
+        54.28,
+        45200.0
+      ]
+    ]
+  },
+  "cuda": {
+    "fp4": {
+      "columns": [
+        "n",
+        "k",
+        "rows",
+        "relative_l2",
+        "us",
+        "gb_per_second",
+        "tflops"
+      ],
+      "data": [
+        [
+          4096.0,
+          6656.0,
+          1.0,
+          0.00066,
+          9.83,
+          1559.5,
+          5.54
+        ],
+        [
+          4096.0,
+          6656.0,
+          2.0,
+          0.001112,
+          10.15,
+          1511.5,
+          10.75
+        ],
+        [
+          4096.0,
+          6656.0,
+          8.0,
+          0.000469,
+          13.15,
+          1166.1,
+          33.17
+        ],
+        [
+          4096.0,
+          6656.0,
+          15.0,
+          0.00047,
+          14.73,
+          1041.4,
+          55.54
+        ],
+        [
+          4096.0,
+          6656.0,
+          16.0,
+          0.000483,
+          15.02,
+          1021.2,
+          58.09
+        ],
+        [
+          4096.0,
+          6656.0,
+          17.0,
+          0.000482,
+          18.9,
+          811.4,
+          49.04
+        ],
+        [
+          4096.0,
+          6656.0,
+          31.0,
+          0.000664,
+          30.78,
+          498.2,
+          54.91
+        ],
+        [
+          4096.0,
+          6656.0,
+          32.0,
+          0.000828,
+          31.14,
+          492.4,
+          56.03
+        ],
+        [
+          4096.0,
+          6656.0,
+          33.0,
+          0.000492,
+          28.33,
+          541.3,
+          63.52
+        ],
+        [
+          4096.0,
+          6656.0,
+          64.0,
+          0.001207,
+          25.43,
+          603.1,
+          137.25
+        ],
+        [
+          4096.0,
+          6656.0,
+          400.0,
+          0.000663,
+          37.17,
+          412.6,
+          586.77
+        ],
+        [
+          4096.0,
+          6656.0,
+          512.0,
+          0.000664,
+          38.22,
+          401.2,
+          730.4
+        ],
+        [
+          256.0,
+          6656.0,
+          1.0,
+          0.000661,
+          5.77,
+          166.0,
+          0.59
+        ],
+        [
+          256.0,
+          6656.0,
+          2.0,
+          0.001112,
+          8.07,
+          118.8,
+          0.84
+        ],
+        [
+          256.0,
+          6656.0,
+          8.0,
+          0.00047,
+          7.96,
+          120.4,
+          3.43
+        ],
+        [
+          256.0,
+          6656.0,
+          15.0,
+          0.000471,
+          7.87,
+          121.8,
+          6.5
+        ],
+        [
+          256.0,
+          6656.0,
+          16.0,
+          0.000484,
+          7.95,
+          120.6,
+          6.86
+        ],
+        [
+          256.0,
+          6656.0,
+          17.0,
+          0.000482,
+          7.93,
+          120.9,
+          7.31
+        ],
+        [
+          256.0,
+          6656.0,
+          31.0,
+          0.000665,
+          7.98,
+          120.0,
+          13.23
+        ],
+        [
+          256.0,
+          6656.0,
+          32.0,
+          0.000828,
+          7.89,
+          121.4,
+          13.81
+        ],
+        [
+          256.0,
+          6656.0,
+          33.0,
+          0.000492,
+          23.1,
+          41.5,
+          4.87
+        ],
+        [
+          256.0,
+          6656.0,
+          64.0,
+          0.001208,
+          23.04,
+          41.6,
+          9.47
+        ],
+        [
+          256.0,
+          6656.0,
+          400.0,
+          0.000664,
+          27.13,
+          35.3,
+          50.25
+        ],
+        [
+          256.0,
+          6656.0,
+          512.0,
+          0.000664,
+          27.3,
+          35.1,
+          63.92
+        ],
+        [
+          6656.0,
+          4096.0,
+          1.0,
+          0.000393,
+          8.62,
+          1778.4,
+          6.32
+        ],
+        [
+          6656.0,
+          4096.0,
+          2.0,
+          0.000917,
+          8.77,
+          1748.3,
+          12.43
+        ],
+        [
+          6656.0,
+          4096.0,
+          8.0,
+          0.001547,
+          9.77,
+          1569.6,
+          44.65
+        ],
+        [
+          6656.0,
+          4096.0,
+          15.0,
+          0.001549,
+          13.43,
+          1141.5,
+          60.88
+        ],
+        [
+          6656.0,
+          4096.0,
+          16.0,
+          0.001398,
+          13.61,
+          1126.9,
+          64.11
+        ],
+        [
+          6656.0,
+          4096.0,
+          17.0,
+          0.001397,
+          17.78,
+          862.5,
+          52.13
+        ],
+        [
+          6656.0,
+          4096.0,
+          31.0,
+          0.000413,
+          21.84,
+          702.3,
+          77.41
+        ],
+        [
+          6656.0,
+          4096.0,
+          32.0,
+          0.000789,
+          22.01,
+          696.7,
+          79.27
+        ],
+        [
+          6656.0,
+          4096.0,
+          33.0,
+          0.001771,
+          21.14,
+          725.4,
+          85.12
+        ],
+        [
+          6656.0,
+          4096.0,
+          64.0,
+          0.001446,
+          21.19,
+          723.8,
+          164.7
+        ],
+        [
+          6656.0,
+          4096.0,
+          400.0,
+          0.000403,
+          43.12,
+          355.6,
+          505.76
+        ],
+        [
+          6656.0,
+          4096.0,
+          512.0,
+          0.000415,
+          42.09,
+          364.3,
+          663.22
+        ],
+        [
+          19968.0,
+          6656.0,
+          1.0,
+          0.00066,
+          29.04,
+          2574.7,
+          9.15
+        ],
+        [
+          19968.0,
+          6656.0,
+          2.0,
+          0.001112,
+          29.71,
+          2516.7,
+          17.9
+        ],
+        [
+          19968.0,
+          6656.0,
+          8.0,
+          0.00047,
+          37.24,
+          2007.7,
+          57.11
+        ],
+        [
+          19968.0,
+          6656.0,
+          15.0,
+          0.000471,
+          42.99,
+          1738.8,
+          92.74
+        ],
+        [
+          19968.0,
+          6656.0,
+          16.0,
+          0.000483,
+          44.16,
+          1692.8,
+          96.3
+        ],
+        [
+          19968.0,
+          6656.0,
+          17.0,
+          0.000482,
+          66.4,
+          1126.0,
+          68.06
+        ],
+        [
+          19968.0,
+          6656.0,
+          31.0,
+          0.000664,
+          82.18,
+          909.7,
+          100.27
+        ],
+        [
+          19968.0,
+          6656.0,
+          32.0,
+          0.000828,
+          82.99,
+          900.8,
+          102.49
+        ],
+        [
+          19968.0,
+          6656.0,
+          33.0,
+          0.000492,
+          65.19,
+          1146.8,
+          134.55
+        ],
+        [
+          19968.0,
+          6656.0,
+          64.0,
+          0.001207,
+          40.92,
+          1827.0,
+          415.73
+        ],
+        [
+          19968.0,
+          6656.0,
+          400.0,
+          0.000663,
+          144.63,
+          516.9,
+          735.16
+        ],
+        [
+          19968.0,
+          6656.0,
+          512.0,
+          0.000665,
+          149.08,
+          501.5,
+          912.92
+        ],
+        [
+          6656.0,
+          19968.0,
+          1.0,
+          0.000348,
+          29.23,
+          2557.9,
+          9.09
+        ],
+        [
+          6656.0,
+          19968.0,
+          2.0,
+          0.000839,
+          29.97,
+          2494.4,
+          17.74
+        ],
+        [
+          6656.0,
+          19968.0,
+          8.0,
+          0.000466,
+          38.57,
+          1938.3,
+          55.13
+        ],
+        [
+          6656.0,
+          19968.0,
+          15.0,
+          0.000466,
+          48.53,
+          1540.4,
+          82.16
+        ],
+        [
+          6656.0,
+          19968.0,
+          16.0,
+          0.002043,
+          50.15,
+          1490.8,
+          84.81
+        ],
+        [
+          6656.0,
+          19968.0,
+          17.0,
+          0.002043,
+          75.47,
+          990.6,
+          59.87
+        ],
+        [
+          6656.0,
+          19968.0,
+          31.0,
+          0.000351,
+          102.47,
+          729.6,
+          80.42
+        ],
+        [
+          6656.0,
+          19968.0,
+          32.0,
+          0.000298,
+          103.49,
+          722.4,
+          82.19
+        ],
+        [
+          6656.0,
+          19968.0,
+          33.0,
+          0.002272,
+          48.74,
+          1533.7,
+          179.96
+        ],
+        [
+          6656.0,
+          19968.0,
+          64.0,
+          0.002008,
+          49.92,
+          1497.7,
+          340.8
+        ],
+        [
+          6656.0,
+          19968.0,
+          400.0,
+          0.000351,
+          145.7,
+          513.1,
+          729.75
+        ],
+        [
+          6656.0,
+          19968.0,
+          512.0,
+          0.002229,
+          152.25,
+          491.0,
+          893.89
+        ]
+      ]
+    },
+    "head": {
+      "columns": [
+        "rows",
+        "ms",
+        "differences",
+        "row_differences",
+        "max_error"
+      ],
+      "data": [
+        [
+          1.0,
+          1.667,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.644,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          3.0,
+          1.646,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          1.648,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          1.652,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          6.0,
+          1.667,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          7.0,
+          1.674,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          8.0,
+          1.672,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          9.0,
+          1.663,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          1.666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          11.0,
+          1.666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          12.0,
+          1.672,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          13.0,
+          1.661,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          14.0,
+          1.66,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          15.0,
+          1.661,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          16.0,
+          1.666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          17.0,
+          1.679,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          18.0,
+          1.68,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          19.0,
+          1.681,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          1.681,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          21.0,
+          1.682,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          22.0,
+          1.682,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          23.0,
+          1.683,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          24.0,
+          1.683,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          25.0,
+          1.684,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          26.0,
+          1.685,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          27.0,
+          1.685,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          28.0,
+          1.686,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          29.0,
+          1.687,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          1.688,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          31.0,
+          1.688,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          32.0,
+          1.688,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "attention": [
+      {
+        "window": "0",
+        "p0": "0",
+        "rows": "1",
+        "relative_L2": "0.000000"
+      },
+      {
+        "window": "0",
+        "p0": "1",
+        "rows": "16",
+        "relative_L2": "0.002921"
+      },
+      {
+        "window": "0",
+        "p0": "400",
+        "rows": "1",
+        "relative_L2": "0.003136"
+      },
+      {
+        "window": "0",
+        "p0": "2046",
+        "rows": "27",
+        "relative_L2": "0.003160"
+      },
+      {
+        "window": "0",
+        "p0": "2460",
+        "rows": "512",
+        "relative_L2": "0.003218"
+      },
+      {
+        "window": "0",
+        "p0": "3685",
+        "rows": "1",
+        "relative_L2": "0.003164"
+      },
+      {
+        "window": "0",
+        "p0": "14595",
+        "rows": "1",
+        "relative_L2": "0.003200"
+      },
+      {
+        "window": "0",
+        "p0": "14595",
+        "rows": "9",
+        "relative_L2": "0.003204"
+      },
+      {
+        "window": "2048",
+        "p0": "0",
+        "rows": "1",
+        "relative_L2": "0.000000"
+      },
+      {
+        "window": "2048",
+        "p0": "1",
+        "rows": "16",
+        "relative_L2": "0.002921"
+      },
+      {
+        "window": "2048",
+        "p0": "400",
+        "rows": "1",
+        "relative_L2": "0.003136"
+      },
+      {
+        "window": "2048",
+        "p0": "2046",
+        "rows": "27",
+        "relative_L2": "0.003176"
+      },
+      {
+        "window": "2048",
+        "p0": "2460",
+        "rows": "512",
+        "relative_L2": "0.003202"
+      },
+      {
+        "window": "2048",
+        "p0": "3685",
+        "rows": "1",
+        "relative_L2": "0.003233"
+      },
+      {
+        "window": "2048",
+        "p0": "14595",
+        "rows": "1",
+        "relative_L2": "0.003184"
+      },
+      {
+        "window": "2048",
+        "p0": "14595",
+        "rows": "9",
+        "relative_L2": "0.003192"
+      }
+    ],
+    "ops_sha256": "653266b318a81b1ff3064a7c25377121cec0f5cd0233cdde14134a40728c28d1"
+  },
+  "deployment": {
+    "patch_id": "67ec6530a08b",
+    "sha256": {
+      "tensorfold-native": "6f2c294923f425c4df9358dc5cf6150c00c76f2bcd75d0232c17b5d2c90c5968",
+      "libmuse.so": "faf1ad2c8715e26fff8efd04d56e81c667055d7fa09e7020216e6ede380cb7e1",
+      "libcublasLt.so.13": "a171fffeac32be8ff86b2492ba89e0fb666ecb1b3f656596fcc969b8886274be"
+    },
+    "version": "TensorFold 1.4.6",
+    "build": "c1b50a18c86cddec26664f6607b8b61b9de65dfd",
+    "zig": "0.17.0",
+    "cuda": "13.1.1",
+    "sm": "120a",
+    "host_tests": 76,
+    "trials": [
+      {
+        "label": "llama-b13494-Q4_K",
+        "wall_s": 33.97620119100611
+      },
+      {
+        "label": "TensorFold-c1b50a18-NVFP4",
+        "wall_s": 181.0101733410047
+      },
+      {
+        "label": "TensorFold-c1b50a18-exl3",
+        "wall_s": 187.97242261297652
+      },
+      {
+        "label": "TensorFold-c1b50a18-nv-window",
+        "wall_s": 51.24781220100704
+      },
+      {
+        "label": "TensorFold-c1b50a18-exl3-window",
+        "wall_s": 58.126473393997
+      },
+      {
+        "label": "TensorFold-c1b50a18-nv-verified",
+        "wall_s": 51.20673128899216
+      },
+      {
+        "label": "TensorFold-c1b50a18-exl3-verified",
+        "wall_s": 58.13613529501163
+      },
+      {
+        "label": "TensorFold-c1b50a18-production-w4a16",
+        "wall_s": 51.238375862987596
+      },
+      {
+        "label": "TensorFold-c1b50a18-a4-lt",
+        "wall_s": 55.20204949299659,
+        "gpu": {
+          "sm_mhz": 2242.0,
+          "mem_mhz": 13365.0,
+          "watts": 228.04000000000002,
+          "temp_c": 53.24,
+          "free_mib": 4157.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-a4-small",
+        "wall_s": 39.85928324100678,
+        "gpu": {
+          "sm_mhz": 2197.0,
+          "mem_mhz": 13365.0,
+          "watts": 252.95,
+          "temp_c": 53.95,
+          "free_mib": 4121.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-a4-fast",
+        "wall_s": 28.7528176190026,
+        "gpu": {
+          "sm_mhz": 2047.0,
+          "mem_mhz": 13365.0,
+          "watts": 299.25,
+          "temp_c": 56.225,
+          "free_mib": 4157.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-ship",
+        "wall_s": 33.441208455005835,
+        "gpu": {
+          "sm_mhz": 2077.0,
+          "mem_mhz": 13365.0,
+          "watts": 298.45,
+          "temp_c": 54.99,
+          "free_mib": 23603.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-ship-raw",
+        "wall_s": 28.389303690979432,
+        "gpu": {
+          "sm_mhz": 2062.0,
+          "mem_mhz": 13365.0,
+          "watts": 298.34,
+          "temp_c": 53.625,
+          "free_mib": 23603.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-a4-qualified-shortctx",
+        "wall_s": 28.80162738999934,
+        "gpu": {
+          "sm_mhz": 2032.0,
+          "mem_mhz": 13365.0,
+          "watts": 299.46,
+          "temp_c": 59.64,
+          "free_mib": 29117.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-qualified-raw",
+        "wall_s": 26.357870957996056,
+        "gpu": {
+          "sm_mhz": 1957.0,
+          "mem_mhz": 13365.0,
+          "watts": 299.74,
+          "temp_c": 53.239999999999995,
+          "free_mib": 23603.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-duo",
+        "wall_s": 24.430331383016892,
+        "gpu": {
+          "sm_mhz": 1976.0,
+          "mem_mhz": 13365.0,
+          "watts": 300.175,
+          "temp_c": 54.16,
+          "free_mib": 23603.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-duo-top",
+        "wall_s": 24.39575575899653,
+        "gpu": {
+          "sm_mhz": 1935.0,
+          "mem_mhz": 13365.0,
+          "watts": 299.96000000000004,
+          "temp_c": 58.615,
+          "free_mib": 23603.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-mse",
+        "wall_s": 24.28123331900133,
+        "gpu": {
+          "sm_mhz": 1965.0,
+          "mem_mhz": 13365.0,
+          "watts": 299.78,
+          "temp_c": 55.75,
+          "free_mib": 23603.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-mse-actfast",
+        "wall_s": 23.327412321981683,
+        "gpu": {
+          "sm_mhz": 1961.0,
+          "mem_mhz": 13365.0,
+          "watts": 300.12,
+          "temp_c": 53.79,
+          "free_mib": 23603.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-mse-top",
+        "wall_s": 23.93797345100029,
+        "gpu": {
+          "sm_mhz": 1935.0,
+          "mem_mhz": 13365.0,
+          "watts": 299.97,
+          "temp_c": 53.379999999999995,
+          "free_mib": 23603.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-winner-compare",
+        "wall_s": 23.06034674403054,
+        "gpu": {
+          "sm_mhz": 1965.0,
+          "mem_mhz": 13365.0,
+          "watts": 300.02,
+          "temp_c": 50.36,
+          "free_mib": 23549.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-early-compare",
+        "wall_s": 23.070003939988965,
+        "gpu": {
+          "sm_mhz": 1950.0,
+          "mem_mhz": 13365.0,
+          "watts": 300.19,
+          "temp_c": 50.55,
+          "free_mib": 23549.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-recipe",
+        "wall_s": 23.26878732998739
+      },
+      {
+        "label": "TensorFold-c1b50a18-a4-control",
+        "wall_s": 28.980491890004487
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-pact-ab",
+        "wall_s": 23.33739329598029,
+        "gpu": {
+          "sm_mhz": 1972.0,
+          "mem_mhz": 13365.0,
+          "watts": 299.88,
+          "temp_c": 64.03,
+          "free_mib": 23551.0
+        }
+      },
+      {
+        "label": "TensorFold-c1b50a18-a4-control2",
+        "wall_s": 29.201867099014635
+      },
+      {
+        "label": "TensorFold-c1b50a18-draft-production",
+        "wall_s": 22.942033646984783,
+        "gpu": {
+          "sm_mhz": 1980.0,
+          "mem_mhz": 13365.0,
+          "watts": 300.02,
+          "temp_c": 49.14,
+          "free_mib": 45200.0
+        }
+      }
+    ],
+    "gpu_process_mib": {
+      "before": 42878,
+      "w4a16": 46530,
+      "draft-production": 52104
+    },
+    "production_bench_sha256": "808ed658ef8f82424cfc6bd8b7925147e0526c9596f2f0e0df57f997abad46ea",
+    "hf_revision": "7a97fda9cf91cfef3b23f401ad74d880f9e9fc29",
+    "recipe_sha256": {
+      "serve.sh": "163c711d44bcf2e29575d0c7551d00ba8079c351474e0f41585885735b0492d2",
+      "build.sh": "e54a9bc568877c8da0bf0833ee31c2f109ae6a24445e06be1b0021d5dc30942c",
+      "export.cu": "b284143f217089046f120f3eabdcf6e18703d22f4e2134808261c3270a9b06a2",
+      "export.py": "1f6ce1a784b69d9008abffdc6b202f0a0da82fcf789939a856a2035ceb495f80",
+      "muse-quant.patch": "46543278e77112b13f5fe968d53f414d825747041032c57a846e0b02904b1ca4",
+      "bench/compare.py": "5b57f7fe6a61d9216f654e5f28b735a2a9467583dc438686752766e8bc600361"
+    },
+    "recipe_binaries": {
+      "tensorfold-native": "51245a64ad6611d0b215ec51a76a4a149ea6e7c51ba91ec7528f4b14beaf23ee",
+      "libmuse.so": "aedc9ad729f0ef29276fd4d8b4579e5f8c4ba089695805f01371fba22977f64f",
+      "libcublasLt.so.13": "a171fffeac32be8ff86b2492ba89e0fb666ecb1b3f656596fcc969b8886274be"
+    }
+  }
+}

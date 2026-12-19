@@ -1,0 +1,20 @@
+{
+  "model": "muse-glimmer-1.5-30b-abliterated-nvfp4",
+  "context": 1048576,
+  "parallel": 2,
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "max_tokens": 96,
+  "draft": true,
+  "engine": "TensorFold-c1b50a18-draft-production",
+  "target": "rariruluis/Muse-Glimmer-1.5-30B-abliterated-TensorFold-NVFP4",
+  "revision": "7a97fda9cf91cfef3b23f401ad74d880f9e9fc29",
+  "assistant": "meta-models/Muse-Glimmer-1.5-30B-assistant",
+  "assistant_revision": "f8417c127ef82fd30337acd210ea2a89c9f9f65c",
+  "kv_cache": "bf16",
+  "serve_max_tokens": 16384,
+  "patch_sha256": "46543278e77112b13f5fe968d53f414d825747041032c57a846e0b02904b1ca4",
+  "tensorfold": "c1b50a18c86cddec26664f6607b8b61b9de65dfd",
+  "cuda": "13.1.1",
+  "zig": "0.17.0"
+}

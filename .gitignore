@@ -1,0 +1,13 @@
+/bin/
+/build.*/
+/export-nvfp4
+/model/
+/assistant/
+/bf16/
+/exported/
+/.key
+/.cache/
+__pycache__/
+*.safetensors
+*.sqlite
+*.nsys-rep

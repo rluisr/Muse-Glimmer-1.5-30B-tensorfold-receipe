@@ -1,0 +1,18 @@
+TensorFold
+Copyright 2026 TensorFold contributors
+https://github.com/ashhart/TensorFold
+
+TensorFold is licensed under the Apache License, Version 2.0 (LICENSE) from 0.6.0.
+Releases up to 0.5.0 were MIT-licensed, and code written before 0.6.0 keeps its
+MIT notice in LICENSES/MIT.txt. Third-party code and its licenses are listed in
+https://github.com/ashhart/TensorFold/blob/c1b50a18c86cddec26664f6607b8b61b9de65dfd/THIRD_PARTY_NOTICES.md.
+
+TensorFold's DFlash-2 kernels implement z-lab's architecture, MIT License,
+Copyright © 2026 Z Lab (https://github.com/z-lab/dflash).
+
+Muse Glimmer 1.5 30B TensorFold recipe, 2026
+This distribution contains a patch to TensorFold c1b50a18. Files listed in
+muse-quant.patch are modified for Muse CUDA serving, NVFP4 W4A4, EXL3,
+DFlash-2 and tests. The build downloads TensorFold separately. The model
+weights, created by Meta and modified by mrfakename, are distributed
+separately on Hugging Face with the license and usage policy.
